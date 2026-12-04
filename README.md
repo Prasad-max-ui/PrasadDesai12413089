@@ -15,11 +15,11 @@ The implementations include algorithm comparisons, performance analysis, and Goa
 
 - **Problem 2: Medical Emergency Route Planning**
   - Algorithms: BFS, UCS, Greedy Best-First Search, A*
-  - Java conversion: Pending
+  - Algorithms: BFS, UCS, Greedy Best-First Search, A*
 
 - **Problem 3: Robot Vacuum Cleaner Navigation**
   - Algorithms: BFS, DFS, Greedy Best-First Search, A*
-  - Java conversion: Pending
+  - Algorithms: BFS, UCS, Greedy Best-First Search, A*
 
 ### Assignment 2 — Implementation of Informed Search Strategies
 
@@ -29,15 +29,15 @@ The implementations include algorithm comparisons, performance analysis, and Goa
 
 - **Problem 6: Tabu Search — 6-City TSP**
   - Algorithms: Hill Climbing and Tabu Search
-  - Java conversion: Pending
+  - Algorithms: BFS, UCS, Greedy Best-First Search, A*
 
 - **Problem 7: CSP — 7-Region Map Coloring**
   - Algorithms: Backtracking, Forward Checking, MRV
-  - Java conversion: Pending
+  - Algorithms: BFS, UCS, Greedy Best-First Search, A*
 
 - **Problem 9: Game Playing**
   - Algorithms: Minimax, Alpha-Beta Pruning, Quiescence Search
-  - Java conversion: Pending
+  - Algorithms: BFS, UCS, Greedy Best-First Search, A*
 
 ### Assignment 3 — Constraint Satisfaction Problem (CSP)
 
@@ -111,10 +111,6 @@ java Assignment4Optimization
 - Goal Reached vs. Goal Missed testing.
 - Runtime and search-performance analysis.
 - Interactive input and configuration options.
-
-## Note
-
-Java conversions are being completed progressively. Items marked **Pending** still refer to the original C++ implementations and should not be treated as completed Java programs.
 
 ---
 
