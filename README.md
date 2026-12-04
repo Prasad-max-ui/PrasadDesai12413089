@@ -1,9 +1,8 @@
-
 # Artificial_Intelligence_Assignments_12413724
 
-Menu-driven **Java** implementations and VIT Pune AI lab assignments. This repository contains practical implementations of Artificial Intelligence algorithms, including search strategies, Constraint Satisfaction Problems (CSP), and population-based optimization techniques.
+Menu-driven **Java** implementations of VIT Pune Artificial Intelligence laboratory assignments. This repository contains practical implementations of Artificial Intelligence algorithms, including uninformed and informed search strategies, Constraint Satisfaction Problems (CSP), game-playing algorithms, and population-based optimization techniques.
 
-The implementations include algorithm comparisons, performance analysis, and Goal Reached vs. Goal Missed verification.
+The implementations include algorithm comparisons, performance analysis, solution verification, and Goal Reached vs. Goal Missed testing.
 
 ## Assignments Index
 
@@ -23,21 +22,21 @@ The implementations include algorithm comparisons, performance analysis, and Goa
 
 ### Assignment 2 — Implementation of Informed Search Strategies
 
-- **Problem 4: A* Algorithm — 10x10 Grid/Maze Pathfinding**
+- **Problem 4: A-star Algorithm — 10x10 Grid/Maze Pathfinding**
+  - Java implementation: `GridMazePathfinding.java`
   - Algorithms: BFS, Greedy Manhattan, A* Manhattan, A* Euclidean
-  - Java conversion: Pending
 
 - **Problem 6: Tabu Search — 6-City TSP**
-  - Algorithms: Hill Climbing and Tabu Search
-  - Algorithms: BFS, UCS, Greedy Best-First Search, A*
+  - Java implementation: `TabuSearchTSP.java`
+  - Algorithms: Hill Climbing, Tabu Search
 
 - **Problem 7: CSP — 7-Region Map Coloring**
+  - Java implementation: `SevenRegionMapColoring.java`
   - Algorithms: Backtracking, Forward Checking, MRV
-  - Algorithms: BFS, UCS, Greedy Best-First Search, A*
 
 - **Problem 9: Game Playing**
+  - Java implementation: `GamePlaying.java`
   - Algorithms: Minimax, Alpha-Beta Pruning, Quiescence Search
-  - Algorithms: BFS, UCS, Greedy Best-First Search, A*
 
 ### Assignment 3 — Constraint Satisfaction Problem (CSP)
 
@@ -47,7 +46,7 @@ The implementations include algorithm comparisons, performance analysis, and Goa
     - Backtracking
     - Backtracking + Forward Checking
     - Backtracking + Forward Checking + MRV
-  - Includes constraint checking, backtracking analysis, and comparison.
+  - Includes constraint checking, backtracking analysis, and algorithm comparison.
 
 ### Assignment 4 — Local Search Techniques (Unit 5 – Planning)
 
@@ -55,9 +54,9 @@ The implementations include algorithm comparisons, performance analysis, and Goa
 - **Ant Colony Optimization (ACO) — 20-City TSP**
 - **Particle Swarm Optimization (PSO) — 5-D Rastrigin Function**
 
-Java implementation: `Assignment4Optimization.java`
+**Java implementation:** `Assignment4Optimization.java`
 
-Features:
+**Features:**
 - Genetic Algorithm with selection, crossover, mutation, and elitism.
 - Ant Colony Optimization with pheromone updates.
 - Particle Swarm Optimization with personal and global best positions.
@@ -71,32 +70,78 @@ Features:
 - Data Structures and Algorithms
 - Artificial Intelligence Search Techniques
 - Constraint Satisfaction Problems
-- Local Search and Optimization
+- Game-Playing Algorithms
+- Local Search and Optimization Techniques
 
 ## Compilation and Execution
 
 Open the terminal in the directory containing the Java source file.
+
+**General commands:**
 
 ```powershell
 javac FileName.java
 java ClassName
 ```
 
-### Examples
+### Assignment 1 — Smart Campus Navigation
 
-**Assignment 1 — Problem 1**
 ```powershell
 javac SmartCampusNavigation.java
 java SmartCampusNavigation
 ```
 
-**Assignment 3 — CSP**
+### Assignment 1 — Medical Emergency Route Planning
+
+```powershell
+javac MedicalEmergencyRoutePlanning.java
+java MedicalEmergencyRoutePlanning
+```
+
+### Assignment 1 — Robot Vacuum Navigation
+
+```powershell
+javac RobotVacuumNavigation.java
+java RobotVacuumNavigation
+```
+
+### Assignment 2 — Grid/Maze Pathfinding
+
+```powershell
+javac GridMazePathfinding.java
+java GridMazePathfinding
+```
+
+### Assignment 2 — Tabu Search
+
+```powershell
+javac TabuSearchTSP.java
+java TabuSearchTSP
+```
+
+### Assignment 2 — CSP Map Coloring
+
+```powershell
+javac SevenRegionMapColoring.java
+java SevenRegionMapColoring
+```
+
+### Assignment 2 — Game Playing
+
+```powershell
+javac GamePlaying.java
+java GamePlaying
+```
+
+### Assignment 3 — Four-Region Map Coloring
+
 ```powershell
 javac FourRegionCSP.java
 java FourRegionCSP
 ```
 
-**Assignment 4 — GA, ACO and PSO**
+### Assignment 4 — GA, ACO and PSO
+
 ```powershell
 javac Assignment4Optimization.java
 java Assignment4Optimization
@@ -116,4 +161,5 @@ java Assignment4Optimization
 
 **Author:** Prasad Desai  
 **College:** Vishwakarma Institute of Technology (VIT), Pune  
+**Department:** Artificial Intelligence and Data Science  
 **Repository:** Artificial Intelligence Assignments
