@@ -14,11 +14,11 @@ The implementations include algorithm comparisons, performance analysis, and Goa
   - Algorithms: BFS, DFS, Depth-Limited DFS, Greedy Best-First Search, A*
 
 - **Problem 2: Medical Emergency Route Planning**
-  - Algorithms: BFS, UCS, Greedy Best-First Search, A*
+  - Java implementation: `MedicalEmergencyRoutePlanning.java`
   - Algorithms: BFS, UCS, Greedy Best-First Search, A*
 
 - **Problem 3: Robot Vacuum Cleaner Navigation**
-  - Algorithms: BFS, DFS, Greedy Best-First Search, A*
+  - Java implementation: `RobotVacuumNavigation.java`
   - Algorithms: BFS, UCS, Greedy Best-First Search, A*
 
 ### Assignment 2 — Implementation of Informed Search Strategies
